@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌦️ Weather App</h1>
+    <p class="subtitle">Discover weather around the world</p>
+
+    <div class="search-box">
+        <input type="text" id="city-input" placeholder="Enter city name...">
+        <button id="search-btn">Search</button>
+    </div>
+
+    <p id="message"></p>
+
+    <div class="weather-card">
+        <h2 id="city-name">Search for a city</h2>
+        <div class="weather-icon" id="weather-icon">🌤️</div>
+        <h1 id="temperature">--°C</h1>
+        <h3 id="weather-condition">Weather Condition</h3>
+        <p id="weather-time"></p>
+
+        <div class="weather-details">
+            <div>
+                <h3>💧 Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+            <div>
+                <h3>💨 Wind Speed</h3>
+                <p id="wind-speed">-- km/h</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="forecast-section">
+        <h2>📅 5-Day Forecast</h2>
+        <div id="forecast-container" class="forecast-container">
+            <p>Search for a city to see its forecast.</p>
+        </div>
+    </section>
+
+    <div class="recent-searches">
+        <div class="recent-heading">
+            <h3>Recent Searches</h3>
+            <button id="clear-btn">Clear All</button>
+        </div>
+        <div id="recent-cities"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
