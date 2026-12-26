@@ -1,10 +1,8 @@
-🌦️ Weather App
+# 🌦️ Weather App — Real-Time Weather Forecast
 
-A responsive weather application built using HTML, CSS, and JavaScript. Search for cities around the world and view current weather conditions along with a 5-day forecast.
+🌐 **Live Demo:** [View Weather App](https://akshara-git-code.github.io/weather-app/)
 
-Live Demo
-
-View Weather App
+A responsive weather application built using **HTML, CSS, and JavaScript**. Search for cities around the world to view current weather conditions, temperature, and a detailed 5-day forecast.
 
 Features
 
